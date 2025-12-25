@@ -16,3 +16,9 @@
 /android-app/build/
 /android-app/app/build/
 /android-app/local.properties
+/protocol/*
+/samples/*
+*.md
+!README.md
+!**/README.md
+
